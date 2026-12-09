@@ -275,7 +275,7 @@ const Navbar = () => {
                     {/* Account */}
 
                     <a
-                        href="/account"
+                        href="/my-account"
                         className="flex items-center gap-2 text-gray-700 hover:text-[#641B68] transition"
                     >
 
