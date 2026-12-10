@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-
+import logo from "../Assets/logo.jpg"
 import {
     FaSearch,
     FaUser,
@@ -129,25 +129,25 @@ const Navbar = () => {
     ];
 
     return (
-        <header className="w-full bg-white relative z-40">
+        <header className="w-full bg-[#000000] text-[#F5F5F5] relative z-40">
 
             {/* ================= TOP PURPLE BAR ================= */}
 
-            <div className="bg-[#49164F] text-white px-4 md:px-10 py-2 flex justify-between items-center text-xs md:text-sm">
+            <div className="bg-[#D4AF37] text-black px-4 md:px-10 py-2 flex justify-between items-center text-xs md:text-sm">
 
                 <div className="flex items-center gap-3 md:gap-5">
 
                     <a
                         href="tel:+8801XXXXXXXXX"
-                        className="flex items-center gap-2 hover:text-pink-200 transition"
+                        className="flex items-center gap-2 hover:text-black transition"
                     >
-                        <FaPhoneAlt className="text-red-400" />
+                        <FaPhoneAlt className="text-black" />
                         Call: +880 1XXXXXXXXX
                     </a>
 
                     <a
                         href="mailto:info@prettiverse.com"
-                        className="hidden sm:flex items-center gap-2 hover:text-pink-200 transition"
+                        className="hidden sm:flex items-center gap-2 hover:text-black transition"
                     >
                         <FaEnvelope />
                         info@prettiverse.com
@@ -157,19 +157,19 @@ const Navbar = () => {
 
                 <div className="hidden md:flex items-center gap-5">
 
-                    <a href="/track-order" className="hover:text-pink-200 transition">
+                    <a href="/track-order" className="hover:text-black transition">
                         Track your order
                     </a>
 
-                    <span className="border-l border-white/30 h-4"></span>
+                    <span className="border-l border-black/30 h-4"></span>
 
-                    <a href="/store-location" className="hover:text-pink-200 transition">
+                    <a href="/store-location" className="hover:text-black transition">
                         Store location
                     </a>
 
-                    <span className="border-l border-white/30 h-4"></span>
+                    <span className="border-l border-black/30 h-4"></span>
 
-                    <a href="/contact" className="hover:text-pink-200 transition">
+                    <a href="/contact" className="hover:text-black transition">
                         Contact
                     </a>
 
@@ -180,7 +180,7 @@ const Navbar = () => {
 
             {/* ================= MAIN HEADER ================= */}
 
-            <div className="px-4 md:px-10 py-4 flex items-center justify-between gap-4 border-b border-gray-100">
+            <div className="px-4 md:px-10 py-4 flex items-center justify-between gap-4 border-b border-[#D4AF37]/20">
 
                 {/* Logo */}
 
@@ -188,8 +188,8 @@ const Navbar = () => {
                     href="/"
                     className="shrink-0 text-2xl md:text-3xl lg:text-4xl font-extrabold tracking-tight"
                 >
-                    <span className="text-[#25254D]">PRETTI</span>
-                    <span className="text-[#A34C82]">VERSE</span>
+                <img className="h-16 md:h-20 w-auto object-contain" src={logo}/>
+                    
                 </a>
 
 
@@ -204,14 +204,14 @@ const Navbar = () => {
                             href={category.link}
                             className={`text-[11px] 2xl:text-xs font-semibold whitespace-nowrap transition relative group
                                 ${category.offer
-                                    ? "text-[#A34C82]"
-                                    : "text-gray-700 hover:text-[#641B68]"
+                                    ? "text-[#D4AF37]"
+                                    : "text-[#E8E2D0] hover:text-[#F0D675]"
                                 }`}
                         >
 
                             {category.name}
 
-                            <span className="absolute left-0 -bottom-2 w-0 h-[2px] bg-[#641B68] group-hover:w-full transition-all duration-300"></span>
+                            <span className="absolute left-0 -bottom-2 w-0 h-[2px] bg-[#D4AF37] group-hover:w-full transition-all duration-300"></span>
 
                         </a>
 
@@ -228,7 +228,7 @@ const Navbar = () => {
 
                     <a
                         href="/wishlist"
-                        className="flex items-center gap-2 bg-[#641B68] hover:bg-[#49164F] text-white px-3 md:px-4 py-2.5 rounded-md transition"
+                        className="flex items-center gap-2 bg-[#D4AF37] hover:bg-[#F0D675] text-black px-3 md:px-4 py-2.5 rounded-md transition"
                     >
 
                         <FaHeart className="text-lg" />
@@ -237,7 +237,7 @@ const Navbar = () => {
                             Save
                         </span>
 
-                        <span className="text-xs bg-white/20 rounded-full px-1.5">
+                        <span className="text-xs bg-black/10 rounded-full px-1.5">
                             0
                         </span>
 
@@ -248,14 +248,14 @@ const Navbar = () => {
 
                     <a
                         href="/cart"
-                        className="flex items-center gap-2 text-gray-700 hover:text-[#641B68] transition"
+                        className="flex items-center gap-2 text-[#E8E2D0] hover:text-[#F0D675] transition"
                     >
 
                         <div className="relative">
 
                             <FaShoppingCart className="text-xl md:text-2xl" />
 
-                            <span className="absolute -top-2 -right-2 bg-[#641B68] text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center">
+                            <span className="absolute -top-2 -right-2 bg-[#D4AF37] text-black text-[9px] w-4 h-4 rounded-full flex items-center justify-center">
                                 0
                             </span>
 
@@ -265,7 +265,7 @@ const Navbar = () => {
 
                             <p className="text-sm font-semibold">My Cart</p>
 
-                            <p className="text-xs text-gray-400">0 Items</p>
+                            <p className="text-xs text-[#A99B70]">0 Items</p>
 
                         </div>
 
@@ -275,9 +275,10 @@ const Navbar = () => {
                     {/* Account */}
 
                     <a
+
                         href="/my-account"
                         className="flex items-center gap-2 text-gray-700 hover:text-[#641B68] transition"
-                    >
+                  >
 
                         <FaUser className="text-xl" />
 
@@ -294,15 +295,15 @@ const Navbar = () => {
 
             {/* ================= MOBILE CATEGORY NAVIGATION ================= */}
 
-            <div className="xl:hidden flex items-center gap-6 overflow-x-auto whitespace-nowrap px-5 py-3 border-b border-gray-100">
+            <div className="xl:hidden flex items-center gap-6 overflow-x-auto whitespace-nowrap px-5 py-3 border-b border-[#D4AF37]/20">
 
                 {categories.map((category) => (
 
                     <a
                         key={category.name}
                         href={category.link}
-                        className={`text-xs font-semibold hover:text-[#641B68] transition
-                            ${category.offer ? "text-[#A34C82]" : "text-gray-700"}`}
+                        className={`text-xs font-semibold hover:text-[#F0D675] transition
+                            ${category.offer ? "text-[#D4AF37]" : "text-[#E8E2D0]"}`}
                     >
                         {category.name}
                     </a>
@@ -314,14 +315,14 @@ const Navbar = () => {
 
             {/* ================= BROWSE & SEARCH ROW ================= */}
 
-            <div className="px-4 md:px-10 py-3 flex items-center gap-3 md:gap-4 border-b border-gray-100">
+            <div className="px-4 md:px-10 py-3 flex items-center gap-3 md:gap-4 border-b border-[#D4AF37]/20">
 
                 {/* Browse Categories Button */}
 
                 <button
                     onClick={() => setCategoryOpen(!categoryOpen)}
                     aria-expanded={categoryOpen}
-                    className="bg-[#641B68] hover:bg-[#49164F] text-white px-3 md:px-5 py-3.5 rounded-lg flex items-center gap-2 md:gap-3 font-semibold text-xs md:text-sm transition min-w-[145px] md:min-w-[250px]"
+                    className="bg-[#D4AF37] hover:bg-[#F0D675] text-black px-3 md:px-5 py-3.5 rounded-lg flex items-center gap-2 md:gap-3 font-semibold text-xs md:text-sm transition min-w-[145px] md:min-w-[250px]"
                 >
 
                     {categoryOpen ? <FaTimes /> : <FaBars />}
@@ -346,13 +347,13 @@ const Navbar = () => {
                     className="flex-1 relative min-w-0"
                 >
 
-                    <FaSearch className="absolute left-4 md:left-5 top-1/2 -translate-y-1/2 text-gray-400" />
+                    <FaSearch className="absolute left-4 md:left-5 top-1/2 -translate-y-1/2 text-[#A99B70]" />
 
                     <input
                         type="search"
                         name="search"
                         placeholder="Search for skincare, cosmetics, brands..."
-                        className="w-full bg-gray-50 border border-gray-200 rounded-full py-3 pl-10 md:pl-12 pr-4 md:pr-5 outline-none focus:border-[#641B68] focus:bg-white text-xs md:text-sm transition"
+                        className="w-full bg-[#141414] border border-[#D4AF37]/30 rounded-full py-3 pl-10 md:pl-12 pr-4 md:pr-5 outline-none focus:border-[#D4AF37] focus:bg-[#111111] text-xs md:text-sm transition"
                     />
 
                 </form>
@@ -368,7 +369,7 @@ const Navbar = () => {
                             key={label}
                             href={link}
                             aria-label={label}
-                            className="w-10 h-10 border border-gray-200 rounded-lg flex items-center justify-center text-gray-600 hover:bg-[#641B68] hover:text-white hover:border-[#641B68] transition"
+                            className="w-10 h-10 border border-[#D4AF37]/30 rounded-lg flex items-center justify-center text-[#D4AF37] hover:bg-[#F0D675] hover:text-black hover:border-[#D4AF37] transition"
                         >
                             <Icon />
                         </a>
@@ -389,15 +390,15 @@ const Navbar = () => {
                     onMouseLeave={() => setCategoryOpen(false)}
                 >
 
-                    <div className="bg-white border border-gray-200 shadow-2xl rounded-b-xl overflow-hidden">
+                    <div className="bg-[#080808] border border-[#D4AF37]/30 shadow-2xl rounded-b-xl overflow-hidden">
 
                         <div className="grid grid-cols-1 md:grid-cols-12 min-h-[380px]">
 
                             {/* LEFT SIDE - MAIN CATEGORIES */}
 
-                            <div className="md:col-span-3 lg:col-span-3 bg-gray-50 border-r border-gray-100 p-4 md:p-5">
+                            <div className="md:col-span-3 lg:col-span-3 bg-[#141414] border-r border-[#D4AF37]/20 p-4 md:p-5">
 
-                                <h3 className="text-sm font-bold text-gray-900 uppercase tracking-wide mb-4">
+                                <h3 className="text-sm font-bold text-[#F5D76E] uppercase tracking-wide mb-4">
                                     Shop By Category
                                 </h3>
 
@@ -411,8 +412,8 @@ const Navbar = () => {
                                             onClick={() => setActiveCategory(category.name)}
                                             className={`w-full flex items-center justify-between text-left px-4 py-3 rounded-md text-sm font-medium transition
                                                 ${activeCategory === category.name
-                                                    ? "bg-[#641B68] text-white shadow-sm"
-                                                    : "text-gray-700 hover:bg-purple-100 hover:text-[#641B68]"
+                                                    ? "bg-[#D4AF37] text-black shadow-sm"
+                                                    : "text-[#E8E2D0] hover:bg-[#2A2412] hover:text-[#F0D675]"
                                                 }`}
                                         >
 
@@ -429,25 +430,25 @@ const Navbar = () => {
 
                                 {/* Other Links */}
 
-                                <div className="border-t border-gray-200 mt-4 pt-4 space-y-3">
+                                <div className="border-t border-[#D4AF37]/30 mt-4 pt-4 space-y-3">
 
                                     <a
                                         href="/new-arrivals"
-                                        className="block text-sm font-medium text-gray-700 hover:text-[#641B68]"
+                                        className="block text-sm font-medium text-[#E8E2D0] hover:text-[#F0D675]"
                                     >
                                         New Arrivals
                                     </a>
 
                                     <a
                                         href="/best-sellers"
-                                        className="block text-sm font-medium text-gray-700 hover:text-[#641B68]"
+                                        className="block text-sm font-medium text-[#E8E2D0] hover:text-[#F0D675]"
                                     >
                                         Best Sellers
                                     </a>
 
                                     <a
                                         href="/offers"
-                                        className="block text-sm font-semibold text-[#A34C82] hover:text-[#641B68]"
+                                        className="block text-sm font-semibold text-[#D4AF37] hover:text-[#F0D675]"
                                     >
                                         Special Offers
                                     </a>
@@ -465,11 +466,11 @@ const Navbar = () => {
 
                                     <div>
 
-                                        <p className="text-xs text-gray-400 uppercase tracking-widest mb-1">
+                                        <p className="text-xs text-[#A99B70] uppercase tracking-widest mb-1">
                                             Explore Category
                                         </p>
 
-                                        <h3 className="text-xl font-bold text-[#49164F]">
+                                        <h3 className="text-xl font-bold text-[#F0D675]">
                                             {activeData.name}
                                         </h3>
 
@@ -478,7 +479,7 @@ const Navbar = () => {
                                     <a
                                         href={activeData.link}
                                         onClick={() => setCategoryOpen(false)}
-                                        className="text-xs font-semibold text-[#641B68] hover:underline"
+                                        className="text-xs font-semibold text-[#D4AF37] hover:underline"
                                     >
                                         View All
                                     </a>
@@ -496,10 +497,10 @@ const Navbar = () => {
                                             key={index}
                                             href={`/shop?category=${encodeURIComponent(activeData.name)}&subcategory=${encodeURIComponent(item)}`}
                                             onClick={() => setCategoryOpen(false)}
-                                            className="flex items-center gap-2 text-sm text-gray-600 hover:text-[#641B68] hover:translate-x-1 transition"
+                                            className="flex items-center gap-2 text-sm text-[#C8B878] hover:text-[#F0D675] hover:translate-x-1 transition"
                                         >
 
-                                            <span className="w-1.5 h-1.5 rounded-full bg-[#A34C82]"></span>
+                                            <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37]"></span>
 
                                             {item}
 
@@ -510,12 +511,12 @@ const Navbar = () => {
                                 </div>
 
 
-                                <div className="mt-8 pt-5 border-t border-gray-100">
+                                <div className="mt-8 pt-5 border-t border-[#D4AF37]/20">
 
                                     <a
                                         href={activeData.link}
                                         onClick={() => setCategoryOpen(false)}
-                                        className="inline-flex items-center gap-2 text-sm font-bold text-[#641B68] hover:gap-3 transition-all"
+                                        className="inline-flex items-center gap-2 text-sm font-bold text-[#D4AF37] hover:gap-3 transition-all"
                                     >
                                         Explore All {activeData.name}
                                         <span>→</span>

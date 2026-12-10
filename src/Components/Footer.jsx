@@ -1,4 +1,3 @@
-
 import {
     FaFacebookF,
     FaInstagram,
@@ -12,7 +11,6 @@ import {
 } from "react-icons/fa";
 
 const Footer = () => {
-
     const categories = [
         "Skincare",
         "Cosmetics",
@@ -38,18 +36,18 @@ const Footer = () => {
     ];
 
     return (
-        <footer className="w-full bg-[#49164F] text-white">
+        <footer className="w-full bg-[#080808] text-white border-t border-[#D4AF37]/30">
 
             {/* Main Footer */}
             <div className="px-6 md:px-10 lg:px-16 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
 
                 {/* Column 1 - About */}
                 <div>
-                    <h2 className="text-xl font-bold mb-4">
+                    <h2 className="text-xl font-bold mb-4 tracking-wider text-[#D4AF37]">
                         PRETTIVERSE
                     </h2>
 
-                    <p className="text-gray-300 text-sm leading-6 max-w-xs">
+                    <p className="text-gray-400 text-sm leading-6 max-w-xs">
                         PRETTIVERSE brings you premium skincare,
                         cosmetics, hair care and beauty products.
                         Discover your beauty with us.
@@ -57,39 +55,44 @@ const Footer = () => {
 
                     {/* Social Icons */}
                     <div className="flex items-center gap-3 mt-5">
-
                         <a
                             href="#"
-                            className="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center hover:scale-110 transition"
+                            aria-label="Facebook"
+                            className="w-10 h-10 rounded-full border border-[#D4AF37]/40 bg-[#151515] text-[#D4AF37] flex items-center justify-center hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] hover:scale-110 transition"
                         >
                             <FaFacebookF />
                         </a>
 
                         <a
                             href="#"
-                            className="w-10 h-10 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 flex items-center justify-center hover:scale-110 transition"
+                            aria-label="Instagram"
+                            className="w-10 h-10 rounded-full border border-[#D4AF37]/40 bg-[#151515] text-[#D4AF37] flex items-center justify-center hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] hover:scale-110 transition"
                         >
                             <FaInstagram />
                         </a>
 
                         <a
                             href="#"
-                            className="w-10 h-10 rounded-full bg-red-600 flex items-center justify-center hover:scale-110 transition"
+                            aria-label="YouTube"
+                            className="w-10 h-10 rounded-full border border-[#D4AF37]/40 bg-[#151515] text-[#D4AF37] flex items-center justify-center hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] hover:scale-110 transition"
                         >
                             <FaYoutube />
                         </a>
 
                         <a
                             href="#"
-                            className="w-10 h-10 rounded-full bg-black flex items-center justify-center hover:scale-110 transition"
+                            aria-label="TikTok"
+                            className="w-10 h-10 rounded-full border border-[#D4AF37]/40 bg-[#151515] text-[#D4AF37] flex items-center justify-center hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] hover:scale-110 transition"
                         >
                             <FaTiktok />
                         </a>
-
                     </div>
 
                     {/* Install App */}
-                    <button className="mt-5 bg-white/10 hover:bg-white/20 px-5 py-3 rounded-full flex items-center gap-3 text-sm font-semibold transition">
+                    <button
+                        type="button"
+                        className="mt-5 bg-[#D4AF37] text-black hover:bg-[#F0D675] px-5 py-3 rounded-full flex items-center gap-3 text-sm font-semibold transition"
+                    >
                         <FaMobileAlt className="text-lg" />
                         Install App
                     </button>
@@ -97,7 +100,7 @@ const Footer = () => {
 
                 {/* Column 2 - Categories */}
                 <div>
-                    <h3 className="text-lg font-bold mb-4">
+                    <h3 className="text-lg font-bold mb-4 text-[#D4AF37]">
                         Categories
                     </h3>
 
@@ -106,7 +109,7 @@ const Footer = () => {
                             <li key={index}>
                                 <a
                                     href="#"
-                                    className="text-gray-300 text-sm hover:text-white hover:pl-1 transition-all"
+                                    className="text-gray-400 text-sm hover:text-[#D4AF37] hover:pl-1 transition-all"
                                 >
                                     {category}
                                 </a>
@@ -117,7 +120,7 @@ const Footer = () => {
 
                 {/* Column 3 - Help */}
                 <div>
-                    <h3 className="text-lg font-bold mb-4">
+                    <h3 className="text-lg font-bold mb-4 text-[#D4AF37]">
                         Help
                     </h3>
 
@@ -126,7 +129,7 @@ const Footer = () => {
                             <li key={index}>
                                 <a
                                     href="#"
-                                    className="text-gray-300 text-sm hover:text-white hover:pl-1 transition-all"
+                                    className="text-gray-400 text-sm hover:text-[#D4AF37] hover:pl-1 transition-all"
                                 >
                                     {link}
                                 </a>
@@ -137,40 +140,37 @@ const Footer = () => {
 
                 {/* Column 4 - Contact */}
                 <div>
-                    <h3 className="text-lg font-bold mb-4">
+                    <h3 className="text-lg font-bold mb-4 text-[#D4AF37]">
                         Contact
                     </h3>
 
-                    <div className="space-y-3 text-sm text-gray-300">
-
+                    <div className="space-y-3 text-sm text-gray-400">
                         <p className="flex items-center gap-3">
-                            <FaPhoneAlt className="text-red-400 shrink-0" />
+                            <FaPhoneAlt className="text-[#D4AF37] shrink-0" />
                             +880 1XXXXXXXXX
                         </p>
 
                         <p className="flex items-center gap-3">
-                            <FaEnvelope className="shrink-0" />
+                            <FaEnvelope className="text-[#D4AF37] shrink-0" />
                             info@prettiverse.com
                         </p>
 
                         <p className="flex items-start gap-3 leading-6">
-                            <FaMapMarkerAlt className="text-red-400 mt-1 shrink-0" />
+                            <FaMapMarkerAlt className="text-[#D4AF37] mt-1 shrink-0" />
                             Your Business Address, Dhaka, Bangladesh
                         </p>
 
-                        <span className="inline-block mt-2 bg-white/10 px-3 py-1.5 rounded text-xs font-semibold text-white">
+                        <span className="inline-block mt-2 bg-[#D4AF37]/10 border border-[#D4AF37]/40 px-3 py-1.5 rounded text-xs font-semibold text-[#F0D675]">
                             Cash on Delivery
                         </span>
-
                     </div>
                 </div>
-
             </div>
 
             {/* Copyright */}
-            <div className="border-t border-white/10 py-5 px-5 text-center">
-                <p className="text-gray-300 text-xs md:text-sm">
-                    © 2026 PRETTIVERSE. All rights reserved. · Web Development
+            <div className="border-t border-[#D4AF37]/20 py-5 px-5 text-center bg-black">
+                <p className="text-gray-500 text-xs md:text-sm">
+                    © 2026 <span className="text-[#D4AF37] font-semibold">PRETTIVERSE</span>. All rights reserved. · Web Development
                 </p>
             </div>
 
@@ -179,11 +179,11 @@ const Footer = () => {
                 href="https://wa.me/8801XXXXXXXXX"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center text-2xl shadow-lg transition hover:scale-110 z-50"
+                aria-label="Chat with us on WhatsApp"
+                className="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-[#D4AF37] hover:bg-[#F0D675] text-black flex items-center justify-center text-2xl shadow-lg shadow-[#D4AF37]/20 transition hover:scale-110 z-50"
             >
                 <FaWhatsapp />
             </a>
-
         </footer>
     );
 };
