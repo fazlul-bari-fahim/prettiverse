@@ -19,7 +19,8 @@ const Footer = () => {
         "Fragrance",
         "New Arrivals",
         "Best Sellers",
-        "Offers"
+        "Offers",
+        "Brands"
     ];
 
     const helpLinks = [
@@ -147,7 +148,7 @@ const Footer = () => {
                     <div className="space-y-3 text-sm text-gray-400">
                         <p className="flex items-center gap-3">
                             <FaPhoneAlt className="text-[#D4AF37] shrink-0" />
-                            +880 1XXXXXXXXX
+                            +8801797 129-860
                         </p>
 
                         <p className="flex items-center gap-3">
@@ -176,7 +177,7 @@ const Footer = () => {
 
             {/* WhatsApp Floating Button */}
             <a
-                href="https://wa.me/8801XXXXXXXXX"
+                href="https://wa.me/8801797129860"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Chat with us on WhatsApp"
